@@ -130,7 +130,7 @@ demo.close()
 
 ### OUTPUT:
 <img width="959" height="465" alt="image" src="https://github.com/user-attachments/assets/f22e21a0-f4be-43bf-819e-fb6a860d9c47" />
-<img width="955" height="461" alt="image" src="https://github.com/user-attachments/assets/444484d4-9bfb-4273-8143-7c9ef0fd8918" />
+<img width="1552" height="745" alt="image" src="https://github.com/user-attachments/assets/17ba2c09-a323-45eb-8f82-c59946d189c2" />
 
 <img width="955" height="442" alt="image" src="https://github.com/user-attachments/assets/84c18bea-f3ff-437a-ada7-4c02ec900131" />
 
